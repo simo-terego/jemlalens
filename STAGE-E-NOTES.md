@@ -4,6 +4,7 @@ Date: 2026-12-01. Project root: `~/workspace/jemlalens/`, app: `~/workspace/jeml
 Server: `php artisan serve --host=127.0.0.1 --port=8003` (left running).
 DB: `jemlalens_db`, 183 tables. Admin: `admin@example.com` / `admin123`, locale `ar`.
 Repo: https://github.com/simo-terego/jemlalens (public, created Stage E).
+First commit: `67894692a0f13e6e6638c0baba203f67dbdbc20a` ("JemlaLens MVP (Stage E)").
 
 ## Step 1 — Merge wiring (provider)
 `app/packages/Simo/JemlaLens/src/Providers/JemlaLensServiceProvider.php`, `boot()`:
