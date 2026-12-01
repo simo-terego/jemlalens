@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'title' => 'WhatsApp inbox',
+    'empty' => 'No WhatsApp conversations yet.',
+    'customer' => 'Customer',
+    'phone' => 'Phone',
+    'order' => 'Order',
+    'status' => 'Status',
+    'last_message' => 'Last message',
+    'ai' => 'AI',
+    'ai_on' => 'AI on',
+    'ai_paused' => 'AI paused',
+    'open' => 'Open',
+    'closed' => 'Closed',
+    'reply' => 'Reply',
+    'reply_placeholder' => 'Write a reply…',
+    'send' => 'Send',
+    'pause_ai' => 'Pause AI (human handoff)',
+    'resume_ai' => 'Resume AI',
+    'resend_confirmation' => 'Resend order confirmation',
+    'inbound' => 'Customer',
+    'outbound' => 'Store',
+    'intent' => 'Intent',
+    'product_mentioned' => 'Product mentioned',
+    'back' => 'Back to inbox',
+];

@@ -1,0 +1,230 @@
+<?php
+
+return [
+    [
+        'key' => 'dashboard',
+        'name' => 'marketplace::menu.dashboard',
+        'route' => [
+            'admin.dashboard.index',
+            'admin.dashboard.stats',
+        ],
+        'sort' => 1,
+    ], [
+        'key' => 'cod_orders',
+        'name' => 'marketplace::menu.cod_orders',
+        'route' => [
+            'admin.marketplace.operations.dashboard',
+            'admin.marketplace.operations.crm.index',
+            'admin.marketplace.operations.crm.queue',
+            'admin.marketplace.operations.crm.customers',
+            'admin.marketplace.operations.crm.show',
+            'admin.marketplace.operations.crm.call',
+            'admin.marketplace.operations.crm.move',
+        ],
+        'sort' => 11,
+    ], [
+        'key' => 'dispatch',
+        'name' => 'marketplace::menu.dispatch',
+        'route' => [
+            'admin.marketplace.operations.dispatch.board',
+            'admin.marketplace.operations.dispatch.assign',
+            'admin.marketplace.operations.dispatch.shipments',
+            'admin.marketplace.operations.dispatch.show',
+            'admin.marketplace.operations.dispatch.advance',
+            'admin.marketplace.operations.dispatch.tracking',
+            'admin.marketplace.operations.dispatch.label',
+        ],
+        'sort' => 12,
+    ], [
+        'key' => 'couriers',
+        'name' => 'marketplace::menu.couriers',
+        'route' => [
+            'admin.marketplace.operations.couriers.index',
+            'admin.marketplace.operations.couriers.create',
+            'admin.marketplace.operations.couriers.store',
+            'admin.marketplace.operations.couriers.edit',
+            'admin.marketplace.operations.couriers.update',
+            'admin.marketplace.operations.couriers.toggle',
+        ],
+        'sort' => 13,
+    ], [
+        'key' => 'cash_settlement',
+        'name' => 'marketplace::menu.cash_settlement',
+        'route' => [
+            'admin.marketplace.operations.settlement.index',
+            'admin.marketplace.operations.settlement.request',
+            'admin.marketplace.operations.settlement.decide',
+        ],
+        'sort' => 14,
+    ], [
+        'key' => 'pos',
+        'name' => 'marketplace::menu.pos',
+        'route' => [
+            'admin.marketplace.operations.pos.registers',
+            'admin.marketplace.operations.pos.registers.open',
+            'admin.marketplace.operations.pos.registers.select',
+            'admin.marketplace.operations.pos.registers.close',
+            'admin.marketplace.operations.pos.sale',
+            'admin.marketplace.operations.pos.search',
+            'admin.marketplace.operations.pos.add',
+            'admin.marketplace.operations.pos.update',
+            'admin.marketplace.operations.pos.remove',
+            'admin.marketplace.operations.pos.discount',
+            'admin.marketplace.operations.pos.customer',
+            'admin.marketplace.operations.pos.checkout',
+            'admin.marketplace.operations.pos.hold',
+            'admin.marketplace.operations.pos.held',
+            'admin.marketplace.operations.pos.resume',
+            'admin.marketplace.operations.pos.approve',
+            'admin.marketplace.operations.pos.reject',
+            'admin.marketplace.operations.pos.history',
+            'admin.marketplace.operations.pos.receipt',
+        ],
+        'sort' => 15,
+    ], [
+        'key' => 'sellers',
+        'name' => 'marketplace::menu.sellers',
+        'route' => [
+            'admin.marketplace.sellers.index',
+            'admin.marketplace.sellers.create',
+            'admin.marketplace.sellers.store',
+            'admin.marketplace.sellers.edit',
+            'admin.marketplace.sellers.update',
+            'admin.marketplace.sellers.approve',
+            'admin.marketplace.sellers.reject',
+            'admin.marketplace.sellers.suspend',
+            'admin.marketplace.sellers.products.approve',
+            'admin.marketplace.sellers.products.unapprove',
+        ],
+        'sort' => 16,
+    ], [
+        'key' => 'products',
+        'name' => 'marketplace::menu.products',
+        'route' => [
+            'admin.catalog.products.index',
+        ],
+        'sort' => 17,
+    ], [
+        'key' => 'payouts',
+        'name' => 'marketplace::menu.payouts',
+        'route' => [
+            'admin.marketplace.payouts.index',
+            'admin.marketplace.payouts.approve',
+            'admin.marketplace.payouts.pay',
+            'admin.marketplace.payouts.reject',
+        ],
+        'sort' => 18,
+    ], [
+        'key' => 'coupons',
+        'name' => 'marketplace::menu.coupons',
+        'route' => [
+            'admin.marketplace.coupons.index',
+        ],
+        'sort' => 19,
+    ], [
+        'key' => 'customers_loyalty',
+        'name' => 'marketplace::menu.customers_loyalty',
+        'route' => [
+            'admin.marketplace.customers.index',
+            'admin.marketplace.returns.index',
+            'admin.marketplace.returns.approve',
+            'admin.marketplace.returns.reject',
+        ],
+        'sort' => 20,
+    ], [
+        'key' => 'homepage_sections',
+        'name' => 'marketplace::menu.homepage_sections',
+        'route' => [
+            'admin.marketplace.sections.index',
+            'admin.marketplace.sections.create',
+            'admin.marketplace.sections.store',
+            'admin.marketplace.sections.edit',
+            'admin.marketplace.sections.update',
+            'admin.marketplace.sections.destroy',
+            'admin.marketplace.sections.toggle',
+        ],
+        'sort' => 21,
+    ], [
+        'key' => 'shops',
+        'name' => 'marketplace::menu.shops',
+        'route' => [
+            'shop.marketplace.shops.index',
+        ],
+        'sort' => 22,
+    ], [
+        'key' => 'reports',
+        'name' => 'marketplace::menu.reports',
+        'route' => [
+            'admin.marketplace.reports.index',
+            'admin.marketplace.reports.export',
+        ],
+        'sort' => 23,
+    ], [
+        'key' => 'configuration',
+        'name' => 'marketplace::menu.configuration',
+        'route' => [
+            'admin.configuration.index',
+            'admin.configuration.store',
+            'admin.configuration.search',
+            'admin.configuration.download',
+            'admin.configuration.cache-management.execute',
+        ],
+        'sort' => 24,
+    ], [
+        'key' => 'seller_reports',
+        'name' => 'marketplace::menu.seller_reports',
+        'route' => [
+            'admin.marketplace.seller_reports.index',
+            'admin.marketplace.seller_reports.review',
+            'admin.marketplace.seller_reports.dismiss',
+        ],
+        'sort' => 25,
+    ], [
+        'key' => 'promotions',
+        'name' => 'marketplace::menu.promotions',
+        'route' => [
+            'admin.marketplace.promotions.index',
+            'admin.marketplace.promotions.edit',
+            'admin.marketplace.promotions.update',
+        ],
+        'sort' => 26,
+    ], [
+        'key' => 'confirmation_supervisor',
+        'name' => 'marketplace::roles.confirmation_supervisor',
+        'route' => [
+            'admin.marketplace.assignment.rules.index',
+            'admin.marketplace.assignment.rules.create',
+            'admin.marketplace.assignment.rules.store',
+            'admin.marketplace.assignment.rules.edit',
+            'admin.marketplace.assignment.rules.update',
+            'admin.marketplace.assignment.rules.destroy',
+            'admin.marketplace.assignment.distribute',
+            'admin.marketplace.assignment.pending',
+            'admin.marketplace.assignment.assign',
+            'admin.marketplace.assignment.confirmers.show',
+        ],
+        'sort' => 27,
+    ], [
+        'key' => 'confirmer',
+        'name' => 'marketplace::roles.confirmer',
+        'route' => [
+            'admin.marketplace.operations.crm.my_tasks',
+        ],
+        'sort' => 28,
+    ], [
+        'key' => 'delivery_manager',
+        'name' => 'marketplace::roles.delivery_manager',
+        'route' => [],
+        'sort' => 29,
+    ], [
+        'key' => 'souk_buyer',
+        'name' => 'marketplace::roles.souk_buyer',
+        'route' => [],
+        'sort' => 30,
+    ], [
+        'key' => 'warehouse_controller',
+        'name' => 'marketplace::roles.warehouse_controller',
+        'route' => [],
+        'sort' => 31,
+    ],
+];

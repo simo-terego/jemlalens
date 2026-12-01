@@ -1,0 +1,24 @@
+# JemlaLens repo — what is NOT committed
+# (code + docs + plan are committed; runtime/secret/derived files are not)
+
+# Secrets — never commit. Copy app/.env.example to app/.env locally.
+app/.env
+
+# Dependencies — rebuilt with `composer install` / `npm install`.
+app/vendor/
+app/node_modules/
+
+# Runtime storage — cache, logs, sessions, uploads, generated test images
+# and generated sitemaps. The seeder regenerates offer images; run
+# `php artisan jemlalens:sitemap:generate` to regenerate the sitemap.
+app/storage/
+app/bootstrap/cache/
+app/public/storage
+
+# Database backups — kept locally in backups/ (base + MVP-seeded dumps).
+# Restore with: mysql -u root jemlalens_db < backups/jemlalens_db-mvp-seeded.sql
+backups/
+
+# OS files
+.DS_Store
+Thumbs.db

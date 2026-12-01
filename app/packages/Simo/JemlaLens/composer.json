@@ -1,0 +1,1 @@
+{"autoload":{"psr-4":{"Simo\\JemlaLens\\":"src/"}},"description":"JemlaLens — Moroccan B2B wholesale: visual search, wholesale offers and guaranteed orders.","extra":{"laravel":{"aliases":{},"providers":["Simo\\JemlaLens\\Providers\\JemlaLensServiceProvider"]}},"license":"MIT","minimum-stability":"dev","name":"simo/jemlalens","require":{}}

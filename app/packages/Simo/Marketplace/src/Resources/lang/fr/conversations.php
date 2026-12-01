@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'title' => 'Boîte WhatsApp',
+    'empty' => 'Aucune conversation WhatsApp pour le moment.',
+    'customer' => 'Client',
+    'phone' => 'Téléphone',
+    'order' => 'Commande',
+    'status' => 'Statut',
+    'last_message' => 'Dernier message',
+    'ai' => 'IA',
+    'ai_on' => 'IA active',
+    'ai_paused' => 'IA en pause',
+    'open' => 'Ouverte',
+    'closed' => 'Fermée',
+    'reply' => 'Répondre',
+    'reply_placeholder' => 'Écrire une réponse…',
+    'send' => 'Envoyer',
+    'pause_ai' => 'Mettre l’IA en pause (prise en charge humaine)',
+    'resume_ai' => 'Reprendre l’IA',
+    'resend_confirmation' => 'Renvoyer la confirmation de commande',
+    'inbound' => 'Client',
+    'outbound' => 'Boutique',
+    'intent' => 'Intention',
+    'product_mentioned' => 'Produit mentionné',
+    'back' => 'Retour à la boîte',
+];
