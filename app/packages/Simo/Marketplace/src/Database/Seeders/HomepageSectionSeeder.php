@@ -23,9 +23,9 @@ class HomepageSectionSeeder extends Seeder
                 'slide1_title' => 'Authentic Moroccan Products — Cash on Delivery',
                 'slide1_link' => '/search?query=argan',
                 'slide2_title' => 'Handmade by Moroccan Artisans',
-                'slide2_link' => '/seller/souk-argan',
+                'slide2_link' => '/jemlalens/suppliers',
                 'slide3_title' => 'Fast Delivery Across Morocco',
-                'slide3_link' => '/seller/maison-atlas',
+                'slide3_link' => '/jemlalens',
             ],
         ],
         [

@@ -106,6 +106,15 @@ Route::prefix('marketplace/sections')->group(function () {
     Route::post('', [HomepageSectionController::class, 'store'])
         ->name('admin.marketplace.sections.store');
 
+    Route::post('restore-defaults', [HomepageSectionController::class, 'restoreDefaults'])
+        ->name('admin.marketplace.sections.restore_defaults');
+
+    Route::put('core/{id}', [HomepageSectionController::class, 'updateCore'])
+        ->name('admin.marketplace.sections.core.update');
+
+    Route::post('core/{id}/toggle', [HomepageSectionController::class, 'toggleCore'])
+        ->name('admin.marketplace.sections.core.toggle');
+
     Route::get('{id}/edit', [HomepageSectionController::class, 'edit'])
         ->name('admin.marketplace.sections.edit');
 
